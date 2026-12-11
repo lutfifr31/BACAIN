@@ -1,0 +1,10 @@
+# Virtual Environment
+venv/
+.venv/
+
+# File rahasia berisi API Key
+.env
+
+# Cache Python
+__pycache__/
+*.py[cod]
