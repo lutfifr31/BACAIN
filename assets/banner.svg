@@ -1,0 +1,193 @@
+<svg width="900" height="250" viewBox="0 0 900 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2">
+        <animate attributeName="fill" values="#27272A;#27272A;#CBD5E1;#CBD5E1;#27272A" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      </circle>
+    </pattern>
+  </defs>
+
+  
+  <rect x="1" y="1" width="898" height="248" rx="16" stroke-width="2">
+    <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#F8FAFC;#F8FAFC;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    <animate attributeName="stroke" values="#2D2D35;#2D2D35;#CBD5E1;#CBD5E1;#2D2D35" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+  </rect>
+  <rect x="1" y="1" width="898" height="248" rx="16" fill="url(#dotGrid)" opacity="0.65" />
+
+  
+  <g opacity="0.5">
+    <circle cx="120" cy="70" r="2.5">
+      <animate attributeName="cy" values="70;140;70" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="120;145;120" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#64748B;#64748B;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="340" cy="180" r="2">
+      <animate attributeName="cy" values="180;100;180" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="340;310;340" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#64748B;#64748B;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="560" cy="50" r="2">
+      <animate attributeName="cy" values="50;120;50" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="560;590;560" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#64748B;#64748B;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </circle>
+    <path d="M480,180 L483,183 L480,186 L477,183 Z">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 25 -20; 0 0" dur="6s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="rotate" values="0 480 183; 360 480 183" dur="6s" repeatCount="indefinite" additive="sum" />
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#64748B;#64748B;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  
+  <rect x="1" y="28" width="6" height="194" rx="3">
+    <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <g>
+    <rect x="44" y="34" width="295" height="26" rx="13">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="none;none;#CBD5E1;#CBD5E1;none" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <circle cx="60" cy="47" r="4">
+      <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#FFFFFF;#FFFFFF;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite" />
+    </circle>
+    <text x="72" y="51" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="0.8">
+      <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#FFFFFF;#FFFFFF;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      AI STUDY ASSISTANT • ANTI-HALUSINASI
+    </text>
+  </g>
+
+  
+  <text x="44" y="116" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">
+    <animate attributeName="fill" values="#F8FAFC;#F8FAFC;#0B0B0D;#0B0B0D;#F8FAFC" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    BacaIn
+  </text>
+  <text x="44" y="148" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15">
+    <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    Ubah modul &amp; slide kuliah PDF yang panjang menjadi ringkasan terstruktur
+  </text>
+  <text x="44" y="170" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15">
+    <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    serta tanya jawab akurat lengkap dengan referensi nomor halaman.
+  </text>
+
+  
+  <g font-family="&#39;Courier New&#39;, monospace" font-size="12" font-weight="700">
+    
+    <rect x="44" y="194" width="84" height="26" rx="6" stroke-width="1">
+      <animate attributeName="fill" values="#18181B;#18181B;#E2E8F0;#E2E8F0;#18181B" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#3F3F46;#3F3F46;#CBD5E1;#CBD5E1;#3F3F46" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <text x="86" y="211" text-anchor="middle">
+      <animate attributeName="fill" values="#F4F4F5;#F4F4F5;#0B0B0D;#0B0B0D;#F4F4F5" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Python
+    </text>
+
+    
+    <rect x="138" y="194" width="104" height="26" rx="6" stroke-width="1">
+      <animate attributeName="fill" values="#18181B;#18181B;#E2E8F0;#E2E8F0;#18181B" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#3F3F46;#3F3F46;#CBD5E1;#CBD5E1;#3F3F46" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <text x="190" y="211" text-anchor="middle">
+      <animate attributeName="fill" values="#F4F4F5;#F4F4F5;#0B0B0D;#0B0B0D;#F4F4F5" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Streamlit
+    </text>
+
+    
+    <rect x="252" y="194" width="76" height="26" rx="6" stroke-width="1">
+      <animate attributeName="fill" values="#18181B;#18181B;#E2E8F0;#E2E8F0;#18181B" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#3F3F46;#3F3F46;#CBD5E1;#CBD5E1;#3F3F46" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <text x="290" y="211" text-anchor="middle">
+      <animate attributeName="fill" values="#F4F4F5;#F4F4F5;#0B0B0D;#0B0B0D;#F4F4F5" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      PyPDF
+    </text>
+
+    
+    <rect x="338" y="194" width="184" height="26" rx="6" stroke-width="1">
+      <animate attributeName="fill" values="#18181B;#18181B;#E2E8F0;#E2E8F0;#18181B" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#3F3F46;#3F3F46;#CBD5E1;#CBD5E1;#3F3F46" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <text x="430" y="211" text-anchor="middle">
+      <animate attributeName="fill" values="#F4F4F5;#F4F4F5;#0B0B0D;#0B0B0D;#F4F4F5" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Gemini 3.5 Flash Lite
+    </text>
+  </g>
+
+  
+  <g transform="translate(665, 36)">
+    <animateTransform attributeName="transform" type="translate" values="665 36; 665 26; 665 36" dur="3.5s" repeatCount="indefinite" />
+
+    
+    <rect x="12" y="12" width="150" height="168" rx="12" stroke-width="1.5">
+      <animate attributeName="fill" values="#18181B;#18181B;#E2E8F0;#E2E8F0;#18181B" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#27272A;#27272A;#CBD5E1;#CBD5E1;#27272A" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <rect x="0" y="0" width="150" height="168" rx="12" stroke-width="2">
+      <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#FFFFFF;#FFFFFF;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    
+    
+    <rect x="18" y="20" width="44" height="18" rx="4">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <text x="40" y="33" font-family="&#39;Courier New&#39;, monospace" font-size="11" font-weight="800" text-anchor="middle">
+      <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#FFFFFF;#FFFFFF;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      PDF
+    </text>
+    <text x="132" y="33" font-family="&#39;Courier New&#39;, monospace" font-size="11" text-anchor="end">
+      <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Hal. 1–10
+    </text>
+
+    
+    <rect x="18" y="54" width="114" height="7" rx="3.5">
+      <animate attributeName="fill" values="#3F3F46;#3F3F46;#CBD5E1;#CBD5E1;#3F3F46" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="70" width="96" height="7" rx="3.5">
+      <animate attributeName="fill" values="#3F3F46;#3F3F46;#CBD5E1;#CBD5E1;#3F3F46" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="86" width="108" height="7" rx="3.5">
+      <animate attributeName="fill" values="#3F3F46;#3F3F46;#CBD5E1;#CBD5E1;#3F3F46" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <rect x="18" y="102" width="76" height="7" rx="3.5">
+      <animate attributeName="fill" values="#27272A;#27272A;#E2E8F0;#E2E8F0;#27272A" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <rect x="10" y="45" width="130" height="2" rx="1" opacity="0.8">
+      <animate attributeName="y" values="45;115;45" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <rect x="18" y="122" width="114" height="28" rx="6" stroke-width="1">
+      <animate attributeName="fill" values="#18181B;#18181B;#F1F5F9;#F1F5F9;#18181B" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#52525B;#52525B;#94A3B8;#94A3B8;#52525B" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <text x="75" y="140" font-family="&#39;Courier New&#39;, monospace" font-size="11" font-weight="700" text-anchor="middle">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      [Sumber Hal. 7]
+    </text>
+
+    
+    <g transform="translate(136, -12)">
+      <circle cx="16" cy="16" r="18">
+        <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+        <animate attributeName="stroke" values="#2D2D35;#2D2D35;#CBD5E1;#CBD5E1;#2D2D35" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      </circle>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0 16 16; 360 16 16" dur="6s" repeatCount="indefinite" />
+        <path d="M16 5L18.4 13.6L27 16L18.4 18.4L16 27L13.6 18.4L5 16L13.6 13.6L16 5Z">
+          <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#FFFFFF;#FFFFFF;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+        </path>
+      </g>
+    </g>
+  </g>
+</svg>

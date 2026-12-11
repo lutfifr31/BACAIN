@@ -1,0 +1,157 @@
+<svg width="900" height="175" viewBox="0 0 900 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <style>
+      .step-card { transition: fill 0.5s, stroke 0.5s; }
+      @keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+      .glow-dot { animation: pulse 1.5s infinite ease-in-out; }
+    </style>
+  </defs>
+
+  
+  <rect x="1" y="1" width="898" height="173" rx="14" stroke-width="1.5">
+    <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#F8FAFC;#F8FAFC;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    <animate attributeName="stroke" values="#2D2D35;#2D2D35;#CBD5E1;#CBD5E1;#2D2D35" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <g transform="translate(24, 26)">
+    <rect width="184" height="122" rx="10" stroke-width="1.5">
+      <animate attributeName="fill" values="#141418;#141418;#FFFFFF;#FFFFFF;#141418" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#3F3F46;#3F3F46;#CBD5E1;#CBD5E1;#3F3F46" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <rect x="14" y="14" width="62" height="20" rx="4">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <text x="45" y="28" font-family="&#39;Courier New&#39;, monospace" font-size="11" font-weight="800" text-anchor="middle">
+      <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#FFFFFF;#FFFFFF;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      STEP 01
+    </text>
+    <text x="14" y="58" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" font-weight="700">
+      <animate attributeName="fill" values="#F8FAFC;#F8FAFC;#0B0B0D;#0B0B0D;#F8FAFC" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Ekstraksi PDF
+    </text>
+    <text x="14" y="80" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">
+      <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Tarik teks tiap halaman
+    </text>
+    <text x="14" y="98" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">
+      <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      &amp; simpan nomor halaman
+    </text>
+  </g>
+
+  
+  <g>
+    <path d="M214 87H236M236 87L230 81M236 87L230 93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </path>
+    <circle cx="225" cy="87" r="3" class="glow-dot">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="214;236;214" dur="2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  
+  <g transform="translate(244, 26)">
+    <rect width="184" height="122" rx="10" stroke-width="1.5">
+      <animate attributeName="fill" values="#141418;#141418;#FFFFFF;#FFFFFF;#141418" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#3F3F46;#3F3F46;#CBD5E1;#CBD5E1;#3F3F46" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <rect x="14" y="14" width="62" height="20" rx="4">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <text x="45" y="28" font-family="&#39;Courier New&#39;, monospace" font-size="11" font-weight="800" text-anchor="middle">
+      <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#FFFFFF;#FFFFFF;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      STEP 02
+    </text>
+    <text x="14" y="58" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" font-weight="700">
+      <animate attributeName="fill" values="#F8FAFC;#F8FAFC;#0B0B0D;#0B0B0D;#F8FAFC" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Text Chunking
+    </text>
+    <text x="14" y="80" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">
+      <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Pecah dokumen panjang
+    </text>
+    <text x="14" y="98" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">
+      <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      per 1.000 karakter
+    </text>
+  </g>
+
+  
+  <g>
+    <path d="M434 87H456M456 87L450 81M456 87L450 93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </path>
+    <circle cx="445" cy="87" r="3" class="glow-dot">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="434;456;434" dur="2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  
+  <g transform="translate(464, 26)">
+    <rect width="184" height="122" rx="10" stroke-width="1.5">
+      <animate attributeName="fill" values="#141418;#141418;#FFFFFF;#FFFFFF;#141418" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#3F3F46;#3F3F46;#CBD5E1;#CBD5E1;#3F3F46" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <rect x="14" y="14" width="62" height="20" rx="4">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <text x="45" y="28" font-family="&#39;Courier New&#39;, monospace" font-size="11" font-weight="800" text-anchor="middle">
+      <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#FFFFFF;#FFFFFF;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      STEP 03
+    </text>
+    <text x="14" y="58" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" font-weight="700">
+      <animate attributeName="fill" values="#F8FAFC;#F8FAFC;#0B0B0D;#0B0B0D;#F8FAFC" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Keyword Scoring
+    </text>
+    <text x="14" y="80" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">
+      <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Hitung irisan kata kunci
+    </text>
+    <text x="14" y="98" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">
+      <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      &amp; ambil 4 konteks teratas
+    </text>
+  </g>
+
+  
+  <g>
+    <path d="M654 87H676M676 87L670 81M676 87L670 93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </path>
+    <circle cx="665" cy="87" r="3" class="glow-dot">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="654;676;654" dur="2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  
+  <g transform="translate(684, 26)">
+    <rect width="192" height="122" rx="10" stroke-width="1.5">
+      <animate attributeName="fill" values="#141418;#141418;#FFFFFF;#FFFFFF;#141418" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="stroke" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <rect x="14" y="14" width="62" height="20" rx="4">
+      <animate attributeName="fill" values="#FFFFFF;#FFFFFF;#0B0B0D;#0B0B0D;#FFFFFF" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+    </rect>
+    <text x="45" y="28" font-family="&#39;Courier New&#39;, monospace" font-size="11" font-weight="800" text-anchor="middle">
+      <animate attributeName="fill" values="#0B0B0D;#0B0B0D;#FFFFFF;#FFFFFF;#0B0B0D" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      STEP 04
+    </text>
+    <text x="14" y="58" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" font-weight="700">
+      <animate attributeName="fill" values="#F8FAFC;#F8FAFC;#0B0B0D;#0B0B0D;#F8FAFC" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Grounded Answer
+    </text>
+    <text x="14" y="80" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">
+      <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      Ringkasan &amp; jawaban AI
+    </text>
+    <text x="14" y="98" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">
+      <animate attributeName="fill" values="#A1A1AA;#A1A1AA;#475569;#475569;#A1A1AA" keyTimes="0;0.45;0.50;0.95;1" dur="14s" repeatCount="indefinite" />
+      disertai sumber halaman
+    </text>
+  </g>
+</svg>
